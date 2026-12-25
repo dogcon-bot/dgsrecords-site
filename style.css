@@ -162,6 +162,7 @@ a.merch-card:hover{border-color:var(--red)}
 .featured-links a{font-weight:700;text-decoration:underline;text-underline-offset:.18em}
 .foot-slogan{margin:0;font-weight:800;color:var(--ink)}
 .merch-card img{width:100%;border-radius:10px;margin:0 0 .85rem;background:#000}
+.merch-card .price{display:block;margin:.15rem 0 .7rem;font-weight:800;color:var(--ink)}
 @media(max-width:720px){
   .featured{padding-top:1.15rem}
   .hero-brand,.tagline{max-width:100%}
